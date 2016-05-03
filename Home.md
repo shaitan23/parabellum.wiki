@@ -1,3 +1,4 @@
+<!-- -->
 <a href="http://forward-dream.biz/?ref=2855" target="_blanck"><img src="http://forward-dream.biz/banners/468_90.gif"/></a>
 
 	
@@ -5,3 +6,5 @@
 
 
 <a href="http://forward-dream.biz/?ref=2855" target="_blanck"><img src="http://rubmining.ru/img/468x60.gif"/></a>
+
+<a target="_blank" href="https://bitsrapid.com/?refid=151365"><img src="https://bitsrapid.com/promo/336x280.jpg" width="336" height="280" border="0" alt="Bitsrapid" /></a>
