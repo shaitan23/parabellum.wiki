@@ -2,3 +2,5 @@
 
 	
 <a href="https://topmine.io/?reg=65690"><img src="http://cs631319.vk.me/v631319128/1c243/bN48sT3LPck.jpg" alt=""></a>
+
+http://rubmining.ru/img/468x60.gif
