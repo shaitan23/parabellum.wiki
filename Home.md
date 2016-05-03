@@ -9,3 +9,5 @@
 
 <!-- крыж -->	
 <a target="_blank" href="https://bitsrapid.com/?refid=151365"><img src="https://bitsrapid.com/promo/336x280.jpg" width="336" height="280" border="0" alt="Bitsrapid" /></a>
+
+https://payeer.com/xml/export.xml
